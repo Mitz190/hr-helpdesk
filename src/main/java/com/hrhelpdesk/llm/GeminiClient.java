@@ -135,7 +135,7 @@ public class GeminiClient implements LlmClient {
     private static String shorten(String s) {
         if (s == null) return "";
         String t = s.replaceAll("\\s+", " ").trim();
-        return t.length() > 300 ? t.substring(0, 300) + "…" : t;
+        return t.length() > 300 ? t.substring(0, 300) + "..." : t;
     }
 
     private static void sleep(long ms) {
