@@ -1,0 +1,35 @@
+ACME CORP EMPLOYEE HANDBOOK (SAMPLE DATA FOR DEMO)
+
+1. ANNUAL LEAVE
+- Every full-time employee gets 20 days of annual leave per calendar year.
+- Annual leave is deducted from your balance only when your request is approved, not when you apply.
+- Up to 5 unused days can be carried forward to the next year. Carried-forward days must be used by 31 March, after which they expire.
+- Apply at least 3 working days in advance for annual leave longer than 2 days.
+- A single leave request cannot be longer than 30 days.
+
+2. SICK LEAVE
+- Employees get 10 days of paid sick leave per year. It is tracked separately and does not reduce the annual leave balance.
+- A medical certificate is required for 3 or more consecutive days of sick leave.
+- Inform your manager as early as possible on the first day of absence.
+
+3. CASUAL LEAVE
+- Employees get 6 days of casual leave per year for short personal matters.
+- Casual leave does not reduce the annual leave balance.
+
+4. HOW LEAVE IS APPROVED
+- Your direct manager reviews leave requests from their team. HR can review any request.
+- Nobody can approve their own request.
+- A rejection must include a comment explaining the reason.
+- The status and the reviewer's comment appear on your dashboard.
+
+5. HOLIDAYS AND WORKING HOURS
+- The company observes 10 public holidays per year. The list is published each January.
+- Core working hours are 10:00 to 16:00, Monday to Friday. The standard week is 40 hours.
+- Employees may work from home up to 2 days per week with manager approval.
+
+6. PAYROLL
+- Salaries are paid on the last working day of each month.
+- Payslips are available on the day of payment. Payroll questions go to payroll@company.com.
+
+7. CONTACT
+- For anything not covered here, email hr@company.com.
